@@ -27,7 +27,7 @@ variable "cdn_arns" {
 
 variable "op_assumer_arns" {
   type        = list(string)
-  description = "ARNs of principals allowed to sts:AssumeRole the deployer role. Typically `[ns_agent_user_arn]`."
+  description = "ARNs of principals allowed to sts:AssumeRole the scaffolding roles (deployer, log reader). Typically `[ns_agent_user_arn]`."
 }
 
 variable "log_retention_in_days" {
